@@ -19,7 +19,7 @@
     "npm": "=3.10.8"
   },
   "scripts": {
-    "start": "bash config.sh && node keystone -p $PORT"
+    "start": "node init && bash config.sh && node keystone -p $PORT"
   },
   "main": "keystone.js"
 }
